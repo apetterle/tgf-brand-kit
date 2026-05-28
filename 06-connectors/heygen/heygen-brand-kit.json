@@ -1,0 +1,30 @@
+{
+  "spec": "heygen-brand-kit/1.0",
+  "brand": "TGF",
+  "colors": {
+    "primary": "#123B87",
+    "secondary": "#29B7D3",
+    "accent": "#56C9E8",
+    "captionBg": "#0B1C35",
+    "captionText": "#FFFFFF"
+  },
+  "fonts": {
+    "heading": "Sora",
+    "body": "IBM Plex Sans"
+  },
+  "logo": {
+    "primary": "assets/horizontal.png",
+    "mark": "assets/mark.png",
+    "onDark": "assets/mono-white.png"
+  },
+  "lowerThird": "assets/lower-third.png",
+  "intro": "assets/title-card.png",
+  "outro": "assets/end-card.png",
+  "captionStyle": {
+    "font": "IBM Plex Sans",
+    "maxLines": 2,
+    "maxCharsPerLine": 32,
+    "heightPct": 4,
+    "panel": "rounded-dark"
+  }
+}

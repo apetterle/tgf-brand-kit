@@ -1,0 +1,39 @@
+{
+  "spec": "canva-brand-kit/1.0",
+  "brand": "TGF",
+  "colors": {
+    "palette": [
+      "#123B87",
+      "#29B7D3",
+      "#56C9E8",
+      "#0F2752",
+      "#F7FAFF",
+      "#E7EEF8",
+      "#CFD9E8",
+      "#9FB0C5",
+      "#6E829A",
+      "#42556E",
+      "#23354B",
+      "#112338"
+    ],
+    "primary": "#123B87",
+    "secondary": "#29B7D3",
+    "accents": [
+      "#56C9E8",
+      "#0F2752"
+    ],
+    "text": "#112338",
+    "background": "#F7FAFF"
+  },
+  "fonts": {
+    "heading": "Sora",
+    "body": "IBM Plex Sans",
+    "note": "All on Google Fonts; available in Canva's font picker."
+  },
+  "logos": [
+    "logos/primary.png",
+    "logos/horizontal.png",
+    "logos/mark.png",
+    "logos/mono-white.png"
+  ]
+}

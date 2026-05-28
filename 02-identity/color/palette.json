@@ -1,0 +1,120 @@
+{
+  "primary": {
+    "name": "Primary",
+    "hex": "#123B87",
+    "usage": "Primary CTA, core surfaces, key highlights",
+    "onLight": true,
+    "onDark": true
+  },
+  "secondary": {
+    "name": "Secondary",
+    "hex": "#29B7D3",
+    "usage": "Secondary highlights, diagrams, data accents",
+    "onLight": true,
+    "onDark": true
+  },
+  "accent": [
+    {
+      "name": "Accent 1",
+      "hex": "#56C9E8",
+      "usage": "Highlights and emphasis",
+      "onLight": true,
+      "onDark": true
+    },
+    {
+      "name": "Accent 2",
+      "hex": "#0F2752",
+      "usage": "Highlights and emphasis",
+      "onLight": true,
+      "onDark": false
+    }
+  ],
+  "neutrals": [
+    {
+      "name": "Neutral 0",
+      "hex": "#F7FAFF",
+      "usage": "Surfaces and text hierarchy",
+      "onLight": true,
+      "onDark": false
+    },
+    {
+      "name": "Neutral 1",
+      "hex": "#E7EEF8",
+      "usage": "Surfaces and text hierarchy",
+      "onLight": true,
+      "onDark": false
+    },
+    {
+      "name": "Neutral 2",
+      "hex": "#CFD9E8",
+      "usage": "Surfaces and text hierarchy",
+      "onLight": true,
+      "onDark": false
+    },
+    {
+      "name": "Neutral 3",
+      "hex": "#9FB0C5",
+      "usage": "Surfaces and text hierarchy",
+      "onLight": true,
+      "onDark": false
+    },
+    {
+      "name": "Neutral 4",
+      "hex": "#6E829A",
+      "usage": "Surfaces and text hierarchy",
+      "onLight": true,
+      "onDark": true
+    },
+    {
+      "name": "Neutral 5",
+      "hex": "#42556E",
+      "usage": "Surfaces and text hierarchy",
+      "onLight": false,
+      "onDark": true
+    },
+    {
+      "name": "Neutral 6",
+      "hex": "#23354B",
+      "usage": "Surfaces and text hierarchy",
+      "onLight": false,
+      "onDark": true
+    },
+    {
+      "name": "Neutral 7",
+      "hex": "#112338",
+      "usage": "Surfaces and text hierarchy",
+      "onLight": false,
+      "onDark": true
+    }
+  ],
+  "semantic": {
+    "success": {
+      "name": "Success",
+      "hex": "#267C78",
+      "usage": "Positive states",
+      "onLight": true,
+      "onDark": true
+    },
+    "warning": {
+      "name": "Warning",
+      "hex": "#D89A2E",
+      "usage": "Warnings and cautions",
+      "onLight": true,
+      "onDark": false
+    },
+    "error": {
+      "name": "Error",
+      "hex": "#C64E4E",
+      "usage": "Errors and destructive states",
+      "onLight": true,
+      "onDark": false
+    },
+    "info": {
+      "name": "Info",
+      "hex": "#1E61AE",
+      "usage": "Informational surfaces",
+      "onLight": true,
+      "onDark": true
+    }
+  }
+}

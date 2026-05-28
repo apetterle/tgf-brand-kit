@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "mode": "from-text",
+  "formatSlug": "presentation",
+  "gammaFormat": "presentation",
+  "dimensions": "16x9",
+  "syncedAt": "2026-04-23T09:40:45+00:00",
+  "generationId": "7o56A57cIDHNY58afYTL7",
+  "gammaUrl": "https://gamma.app/docs/vq7x1vimmyl1bzt",
+  "exportUrl": "https://assets.api.gamma.app/export/pptx/vq7x1vimmyl1bzt/9f5dc3ecc6d4532854dd2dc62acae832/Catalyzing-Strategy-with-Structure.pptx",
+  "credits": {
+    "deducted": 3,
+    "remaining": 2910
+  },
+  "request": {
+    "additionalInstructions": "Generate a polished, client-ready Gamma presentation from this brand template. Respect the specified content architecture, color palette, typography, audience, and visual motif. Keep the output concise, strategic, and suitable for executive review.",
+    "textMode": "preserve",
+    "format": "presentation",
+    "cardSplit": "inputTextBreaks",
+    "numCards": 10,
+    "textOptions": {
+      "amount": "brief",
+      "tone": "precise, high-agency, measured",
+      "audience": "Board-level advisors, transformation leaders, and executive teams steering organization-wide change.",
+      "language": "en"
+    },
+    "imageOptions": {
+      "source": "placeholder",
+      "style": "Abstract architectural compositions and executive documentary photography with cool grading."
+    },
+    "cardOptions": {
+      "dimensions": "16x9"
+    },
+    "sharingOptions": {
+      "workspaceAccess": "view",
+      "externalAccess": "noAccess"
+    },
+    "exportAs": "pptx"
+  },
+  "note": "Generated through tools/gamma_sync.py using GAMMA_API_KEY from the local environment."
+}

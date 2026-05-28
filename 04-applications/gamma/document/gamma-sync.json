@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "mode": "from-text",
+  "formatSlug": "document",
+  "gammaFormat": "document",
+  "dimensions": "a4",
+  "syncedAt": "2026-04-23T09:42:42+00:00",
+  "generationId": "xaTLUfiWdYemnNzxGnpVN",
+  "gammaUrl": "https://gamma.app/docs/njitt8na7nvntea",
+  "exportUrl": "https://assets.api.gamma.app/export/pdf/njitt8na7nvntea/ba997ab37118523891503b0d0a7e5743/Catalyzing-Strategy.pdf",
+  "credits": {
+    "deducted": 37,
+    "remaining": 2873
+  },
+  "request": {
+    "additionalInstructions": "Generate a polished, client-ready Gamma document from this brand template. Respect the specified content architecture, color palette, typography, audience, and visual motif. Keep the output concise, strategic, and suitable for executive review.",
+    "textMode": "preserve",
+    "format": "document",
+    "cardSplit": "inputTextBreaks",
+    "numCards": 8,
+    "textOptions": {
+      "amount": "brief",
+      "tone": "precise, high-agency, measured",
+      "audience": "Board-level advisors, transformation leaders, and executive teams steering organization-wide change.",
+      "language": "en"
+    },
+    "imageOptions": {
+      "source": "placeholder",
+      "style": "Abstract architectural compositions and executive documentary photography with cool grading."
+    },
+    "cardOptions": {
+      "dimensions": "a4"
+    },
+    "sharingOptions": {
+      "workspaceAccess": "view",
+      "externalAccess": "noAccess"
+    },
+    "exportAs": "pdf"
+  },
+  "note": "Generated through tools/gamma_sync.py using GAMMA_API_KEY from the local environment."
+}

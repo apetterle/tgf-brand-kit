@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "mode": "from-text",
+  "formatSlug": "social-carousel",
+  "gammaFormat": "social",
+  "dimensions": "4x5",
+  "syncedAt": "2026-04-23T09:44:31+00:00",
+  "generationId": "lcyVN3KWOfgoOpoBOCKkU",
+  "gammaUrl": "https://gamma.app/docs/u1p8m5as6mcz0o7",
+  "exportUrl": null,
+  "credits": {
+    "deducted": 3,
+    "remaining": 2803
+  },
+  "request": {
+    "additionalInstructions": "Generate a polished, client-ready Gamma social from this brand template. Respect the specified content architecture, color palette, typography, audience, and visual motif. Keep the output concise, strategic, and suitable for executive review.",
+    "textMode": "preserve",
+    "format": "social",
+    "cardSplit": "inputTextBreaks",
+    "numCards": 8,
+    "textOptions": {
+      "amount": "brief",
+      "tone": "precise, high-agency, measured",
+      "audience": "Board-level advisors, transformation leaders, and executive teams steering organization-wide change.",
+      "language": "en"
+    },
+    "imageOptions": {
+      "source": "placeholder",
+      "style": "Abstract architectural compositions and executive documentary photography with cool grading."
+    },
+    "cardOptions": {
+      "dimensions": "4x5"
+    },
+    "sharingOptions": {
+      "workspaceAccess": "view",
+      "externalAccess": "noAccess"
+    }
+  },
+  "note": "Generated through tools/gamma_sync.py using GAMMA_API_KEY from the local environment."
+}

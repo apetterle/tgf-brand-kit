@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "mode": "from-text",
+  "formatSlug": "webpage",
+  "gammaFormat": "webpage",
+  "dimensions": null,
+  "syncedAt": "2026-04-23T09:43:47+00:00",
+  "generationId": "Rspp9KbaP9BoPYoqOmku6",
+  "gammaUrl": "https://gamma.app/docs/eqnc9kk07j1l7jr",
+  "exportUrl": null,
+  "credits": {
+    "deducted": 64,
+    "remaining": 2809
+  },
+  "request": {
+    "additionalInstructions": "Generate a polished, client-ready Gamma webpage from this brand template. Respect the specified content architecture, color palette, typography, audience, and visual motif. Keep the output concise, strategic, and suitable for executive review.",
+    "textMode": "preserve",
+    "format": "webpage",
+    "textOptions": {
+      "amount": "brief",
+      "tone": "precise, high-agency, measured",
+      "audience": "Board-level advisors, transformation leaders, and executive teams steering organization-wide change.",
+      "language": "en"
+    },
+    "imageOptions": {
+      "source": "placeholder",
+      "style": "Abstract architectural compositions and executive documentary photography with cool grading."
+    },
+    "sharingOptions": {
+      "workspaceAccess": "view",
+      "externalAccess": "noAccess"
+    }
+  },
+  "note": "Generated through tools/gamma_sync.py using GAMMA_API_KEY from the local environment."
+}

@@ -1,0 +1,437 @@
+{
+  "meta": {
+    "name": "TGF",
+    "slug": "tgf",
+    "version": "0.1.0",
+    "createdAt": "2026-04-24T13:13:47+00:00",
+    "updatedAt": "2026-04-24T13:13:47+00:00",
+    "owner": "Project Factory"
+  },
+  "strategy": {
+    "purpose": "TGF gives leadership teams a disciplined framework for turning complex strategic change into governed execution.",
+    "vision": "A world where strategic transformation is directed with clarity instead of improvisation.",
+    "mission": "Equip executives and boards with a clear framework for catalyzing strategy across governance, operations, and AI-era change.",
+    "positioning": {
+      "category": "strategic transformation framework",
+      "forAudience": "Board-level advisors, transformation leaders, and executive teams steering organization-wide change.",
+      "unlike": "ad hoc consulting decks or one-off change programs",
+      "ourBrand": "TGF is the strategic framework brand that turns transformation into a disciplined system leaders can align around.",
+      "because": "its identity, language, and tools all reinforce architecture, rigor, and executive-level clarity."
+    },
+    "audience": {
+      "primary": "Board-level advisors, transformation leaders, and executive teams steering organization-wide change.",
+      "psychographics": [
+        "They value precision over hype.",
+        "They need frameworks that scale across stakeholders.",
+        "They are skeptical of fashionable but shallow strategy language."
+      ],
+      "jobsToBeDone": [
+        "Create a shared transformation framework.",
+        "Translate strategy into decisions and operating rhythm.",
+        "Signal institutional credibility to boards and investors."
+      ],
+      "painPoints": [
+        "Fragmented strategic language across teams.",
+        "Too much motion without a governing frame.",
+        "Low confidence in whether initiatives ladder up to actual strategy."
+      ]
+    },
+    "dna": {
+      "coreValues": [
+        "Clarity",
+        "Discipline",
+        "Authority",
+        "Alignment"
+      ],
+      "personalityAdjectives": [
+        "Architectural",
+        "Exacting",
+        "Calm",
+        "Institutional"
+      ],
+      "archetype": "Ruler",
+      "brandVoiceTraits": [
+        "Precise",
+        "Strategic",
+        "Measured"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "McKinsey Transformation",
+        "positioning": "enterprise transformation advisory",
+        "howWeDiffer": "More ownable as a framework brand and more usable between advisory engagements."
+      },
+      {
+        "name": "Bain Results Delivery",
+        "positioning": "change management discipline",
+        "howWeDiffer": "Sharper visual system and more explicitly framework-led."
+      }
+    ],
+    "mustHave": [
+      "Grid discipline",
+      "Authoritative typography",
+      "Angular structural motifs"
+    ],
+    "mustAvoid": [
+      "Consultancy beige",
+      "Playful startup tropes",
+      "Soft rounded UI language"
+    ],
+    "channels": [
+      "web",
+      "instagram",
+      "linkedin",
+      "x",
+      "youtube",
+      "email",
+      "print",
+      "presentation",
+      "video"
+    ]
+  },
+  "identity": {
+    "logo": {
+      "concept": "A compact monogram built from interlocking structural planes. The mark encodes framework, threshold, and forward momentum without losing executive restraint.",
+      "constructionGrid": "8x8 modular grid; key diagonals at 45 degrees; 1u interior offsets.",
+      "clearspaceUnit": "Use half the mark width as minimum clearspace on all sides.",
+      "minSizePx": 24,
+      "variations": [
+        "primary",
+        "horizontal",
+        "stacked",
+        "mark",
+        "mono-black",
+        "mono-white",
+        "inverse",
+        "favicon",
+        "social-avatar"
+      ]
+    },
+    "color": {
+      "primary": {
+        "name": "Primary",
+        "hex": "#123B87",
+        "usage": "Primary CTA, core surfaces, key highlights",
+        "onLight": true,
+        "onDark": true
+      },
+      "secondary": {
+        "name": "Secondary",
+        "hex": "#29B7D3",
+        "usage": "Secondary highlights, diagrams, data accents",
+        "onLight": true,
+        "onDark": true
+      },
+      "accent": [
+        {
+          "name": "Accent 1",
+          "hex": "#56C9E8",
+          "usage": "Highlights and emphasis",
+          "onLight": true,
+          "onDark": true
+        },
+        {
+          "name": "Accent 2",
+          "hex": "#0F2752",
+          "usage": "Highlights and emphasis",
+          "onLight": true,
+          "onDark": false
+        }
+      ],
+      "neutrals": [
+        {
+          "name": "Neutral 0",
+          "hex": "#F7FAFF",
+          "usage": "Surfaces and text hierarchy",
+          "onLight": true,
+          "onDark": false
+        },
+        {
+          "name": "Neutral 1",
+          "hex": "#E7EEF8",
+          "usage": "Surfaces and text hierarchy",
+          "onLight": true,
+          "onDark": false
+        },
+        {
+          "name": "Neutral 2",
+          "hex": "#CFD9E8",
+          "usage": "Surfaces and text hierarchy",
+          "onLight": true,
+          "onDark": false
+        },
+        {
+          "name": "Neutral 3",
+          "hex": "#9FB0C5",
+          "usage": "Surfaces and text hierarchy",
+          "onLight": true,
+          "onDark": false
+        },
+        {
+          "name": "Neutral 4",
+          "hex": "#6E829A",
+          "usage": "Surfaces and text hierarchy",
+          "onLight": true,
+          "onDark": true
+        },
+        {
+          "name": "Neutral 5",
+          "hex": "#42556E",
+          "usage": "Surfaces and text hierarchy",
+          "onLight": false,
+          "onDark": true
+        },
+        {
+          "name": "Neutral 6",
+          "hex": "#23354B",
+          "usage": "Surfaces and text hierarchy",
+          "onLight": false,
+          "onDark": true
+        },
+        {
+          "name": "Neutral 7",
+          "hex": "#112338",
+          "usage": "Surfaces and text hierarchy",
+          "onLight": false,
+          "onDark": true
+        }
+      ],
+      "semantic": {
+        "success": {
+          "name": "Success",
+          "hex": "#267C78",
+          "usage": "Positive states",
+          "onLight": true,
+          "onDark": true
+        },
+        "warning": {
+          "name": "Warning",
+          "hex": "#D89A2E",
+          "usage": "Warnings and cautions",
+          "onLight": true,
+          "onDark": false
+        },
+        "error": {
+          "name": "Error",
+          "hex": "#C64E4E",
+          "usage": "Errors and destructive states",
+          "onLight": true,
+          "onDark": false
+        },
+        "info": {
+          "name": "Info",
+          "hex": "#1E61AE",
+          "usage": "Informational surfaces",
+          "onLight": true,
+          "onDark": true
+        }
+      },
+      "darkMode": {
+        "bg": "#0B1C35",
+        "surface": "#132B52",
+        "fg": "#F4F8FD",
+        "muted": "#B3C1D1"
+      }
+    },
+    "typography": {
+      "display": {
+        "family": "Sora",
+        "source": "Google Fonts",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ]
+      },
+      "body": {
+        "family": "IBM Plex Sans",
+        "source": "Google Fonts",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ]
+      },
+      "mono": {
+        "family": "IBM Plex Mono",
+        "source": "Google Fonts",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "scale": {
+        "ratio": 1.25,
+        "baseRem": 1,
+        "steps": {
+          "xs": 0.64,
+          "sm": 0.8,
+          "base": 1.0,
+          "md": 1.25,
+          "lg": 1.562,
+          "xl": 1.953,
+          "2xl": 2.441,
+          "3xl": 3.052,
+          "4xl": 3.815,
+          "5xl": 4.768,
+          "6xl": 5.96,
+          "display": 7.451
+        }
+      },
+      "lineHeights": {
+        "tight": 1.08,
+        "normal": 1.55,
+        "relaxed": 1.72
+      },
+      "letterSpacing": {
+        "tight": "-0.02em",
+        "normal": "0",
+        "wide": "0.06em"
+      }
+    },
+    "iconography": {
+      "style": "geometric",
+      "strokeWidth": 1.75,
+      "gridSize": 24,
+      "cornerRadius": 2
+    },
+    "imagery": {
+      "style": "Abstract architectural compositions and executive documentary photography with cool grading.",
+      "treatments": [
+        "Angular cropping",
+        "Thin line overlays",
+        "Cool blue tonal wash"
+      ],
+      "doNots": [
+        "Generic stock handshakes",
+        "Overly busy abstract 3D scenes",
+        "Rounded playful illustrations"
+      ]
+    },
+    "motion": {
+      "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "durations": {
+        "fast": "150ms",
+        "normal": "250ms",
+        "slow": "450ms"
+      },
+      "principles": [
+        "Objects align to grid before they move.",
+        "Motion should feel sequenced, not elastic.",
+        "Use directional reveals to reinforce architecture."
+      ]
+    }
+  },
+  "system": {
+    "spacing": {
+      "baseUnit": 4,
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        16,
+        24,
+        32
+      ]
+    },
+    "radius": {
+      "none": "0",
+      "sm": "4px",
+      "md": "8px",
+      "lg": "18px",
+      "full": "9999px"
+    },
+    "elevation": {
+      "none": "none",
+      "sm": "0 1px 2px rgba(17,35,56,0.06)",
+      "md": "0 8px 24px rgba(17,35,56,0.08)",
+      "lg": "0 16px 40px rgba(17,35,56,0.14)",
+      "xl": "0 24px 60px rgba(17,35,56,0.18)"
+    },
+    "breakpoints": {
+      "xs": "360px",
+      "sm": "640px",
+      "md": "768px",
+      "lg": "1024px",
+      "xl": "1280px",
+      "2xl": "1536px"
+    },
+    "components": {
+      "button": {
+        "radius": "10px",
+        "height": "48px"
+      },
+      "card": {
+        "radius": "18px"
+      },
+      "nav": {
+        "logoHeight": "32px"
+      }
+    }
+  },
+  "voice": {
+    "tone": [
+      "precise",
+      "high-agency",
+      "measured"
+    ],
+    "rules": {
+      "do": [
+        "Lead with the governing idea, then prove it.",
+        "Use short declarative statements.",
+        "Make strategic language concrete."
+      ],
+      "dont": [
+        "Use hype words like disrupt or revolutionize.",
+        "Over-explain with consultant filler.",
+        "Sound breezy or casual in executive contexts."
+      ]
+    },
+    "vocabulary": {
+      "use": [
+        "framework",
+        "catalyze",
+        "govern",
+        "align",
+        "sequence",
+        "signal"
+      ],
+      "avoid": [
+        "synergy",
+        "game-changing",
+        "best-in-class",
+        "disruptive"
+      ]
+    },
+    "samples": {
+      "headline": "Catalyzing strategy with structure.",
+      "microcopy": "See the framework",
+      "longForm": "TGF gives leadership teams a sharper way to govern transformation: one framework, one language, and one operating logic that can survive contact with the real organization."
+    }
+  },
+  "governance": {
+    "misuses": [
+      "Do not distort or redraw the mark outside documented variations.",
+      "Do not introduce new colors outside the approved palette.",
+      "Do not replace the display or body typefaces with near-matches.",
+      "Do not use the optional tagline as a mandatory lockup in every application."
+    ],
+    "approvalChain": [
+      "Tier 1: routine social, email, and internal docs may use approved templates without review.",
+      "Tier 2: external decks, landing pages, and campaigns require design review.",
+      "Tier 3: logo changes, new sub-brands, or architecture changes require brand-owner approval."
+    ],
+    "license": "Concept system for internal brand development and Claude Design handoff."
+  },
+  "assets": {}
+}

@@ -1,0 +1,21 @@
+Copyright (c) 2026 Project Factory — TGF
+
+BRAND ASSET LICENSE
+
+The brand name, logos, wordmarks, and visual identity in this repository are
+proprietary trademarks and assets of Project Factory / TGF. They are
+published here to enable authorized design, content, and engineering workflows.
+
+You MAY:
+- Use these assets and tokens to produce TGF-branded materials on behalf of,
+  or with the authorization of, the brand owner.
+- Reference the structure, tokens, and code scaffolding for those purposes.
+
+You MAY NOT:
+- Use the TGF logos, name, or identity to represent any other product,
+  organization, or person.
+- Redraw, distort, or recolor the logos outside the documented variations.
+- Imply endorsement or affiliation without written permission.
+
+The accompanying tooling (Python generators, HTML/CSS scaffolding) is provided
+"AS IS" without warranty of any kind.

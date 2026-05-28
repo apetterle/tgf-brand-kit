@@ -1,0 +1,215 @@
+{
+  "$description": "TGF design tokens — W3C / Tokens Studio format for the Figma Tokens plugin.",
+  "color": {
+    "brand": {
+      "primary": {
+        "$value": "#123B87",
+        "$type": "color"
+      },
+      "secondary": {
+        "$value": "#29B7D3",
+        "$type": "color"
+      },
+      "accent-1": {
+        "$value": "#56C9E8",
+        "$type": "color"
+      },
+      "accent-2": {
+        "$value": "#0F2752",
+        "$type": "color"
+      }
+    },
+    "neutral": {
+      "neutral-0": {
+        "$value": "#F7FAFF",
+        "$type": "color"
+      },
+      "neutral-1": {
+        "$value": "#E7EEF8",
+        "$type": "color"
+      },
+      "neutral-2": {
+        "$value": "#CFD9E8",
+        "$type": "color"
+      },
+      "neutral-3": {
+        "$value": "#9FB0C5",
+        "$type": "color"
+      },
+      "neutral-4": {
+        "$value": "#6E829A",
+        "$type": "color"
+      },
+      "neutral-5": {
+        "$value": "#42556E",
+        "$type": "color"
+      },
+      "neutral-6": {
+        "$value": "#23354B",
+        "$type": "color"
+      },
+      "neutral-7": {
+        "$value": "#112338",
+        "$type": "color"
+      }
+    },
+    "semantic": {
+      "success": {
+        "$value": "#267C78",
+        "$type": "color"
+      },
+      "warning": {
+        "$value": "#D89A2E",
+        "$type": "color"
+      },
+      "error": {
+        "$value": "#C64E4E",
+        "$type": "color"
+      },
+      "info": {
+        "$value": "#1E61AE",
+        "$type": "color"
+      }
+    }
+  },
+  "fontFamily": {
+    "display": {
+      "$value": "Sora",
+      "$type": "fontFamily"
+    },
+    "body": {
+      "$value": "IBM Plex Sans",
+      "$type": "fontFamily"
+    },
+    "mono": {
+      "$value": "IBM Plex Mono",
+      "$type": "fontFamily"
+    }
+  },
+  "fontSize": {
+    "xs": {
+      "$value": "0.64rem",
+      "$type": "dimension"
+    },
+    "sm": {
+      "$value": "0.8rem",
+      "$type": "dimension"
+    },
+    "base": {
+      "$value": "1.0rem",
+      "$type": "dimension"
+    },
+    "md": {
+      "$value": "1.25rem",
+      "$type": "dimension"
+    },
+    "lg": {
+      "$value": "1.562rem",
+      "$type": "dimension"
+    },
+    "xl": {
+      "$value": "1.953rem",
+      "$type": "dimension"
+    },
+    "2xl": {
+      "$value": "2.441rem",
+      "$type": "dimension"
+    },
+    "3xl": {
+      "$value": "3.052rem",
+      "$type": "dimension"
+    },
+    "4xl": {
+      "$value": "3.815rem",
+      "$type": "dimension"
+    },
+    "5xl": {
+      "$value": "4.768rem",
+      "$type": "dimension"
+    },
+    "6xl": {
+      "$value": "5.96rem",
+      "$type": "dimension"
+    },
+    "display": {
+      "$value": "7.451rem",
+      "$type": "dimension"
+    }
+  },
+  "spacing": {
+    "0": {
+      "$value": "0px",
+      "$type": "dimension"
+    },
+    "1": {
+      "$value": "4px",
+      "$type": "dimension"
+    },
+    "2": {
+      "$value": "8px",
+      "$type": "dimension"
+    },
+    "3": {
+      "$value": "12px",
+      "$type": "dimension"
+    },
+    "4": {
+      "$value": "16px",
+      "$type": "dimension"
+    },
+    "5": {
+      "$value": "20px",
+      "$type": "dimension"
+    },
+    "6": {
+      "$value": "24px",
+      "$type": "dimension"
+    },
+    "8": {
+      "$value": "32px",
+      "$type": "dimension"
+    },
+    "10": {
+      "$value": "40px",
+      "$type": "dimension"
+    },
+    "12": {
+      "$value": "48px",
+      "$type": "dimension"
+    },
+    "16": {
+      "$value": "64px",
+      "$type": "dimension"
+    },
+    "24": {
+      "$value": "96px",
+      "$type": "dimension"
+    },
+    "32": {
+      "$value": "128px",
+      "$type": "dimension"
+    }
+  },
+  "borderRadius": {
+    "none": {
+      "$value": "0",
+      "$type": "borderRadius"
+    },
+    "sm": {
+      "$value": "4px",
+      "$type": "borderRadius"
+    },
+    "md": {
+      "$value": "8px",
+      "$type": "borderRadius"
+    },
+    "lg": {
+      "$value": "18px",
+      "$type": "borderRadius"
+    },
+    "full": {
+      "$value": "9999px",
+      "$type": "borderRadius"
+    }
+  }
+}

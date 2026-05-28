@@ -1,0 +1,4 @@
+# Replit config stub for TGF
+run = "echo 'See replit-agent-prompt.md and tokens/ to scaffold the TGF app.'"
+[nix]
+channel = "stable-24_05"

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TGF Landing Page</title>
+  <link rel="stylesheet" href="../../03-system/tokens.css" />
+</head>
+<body>
+
+<style>
+  body { margin:0; }
+  .container { max-width:72rem; margin:0 auto; padding:0 var(--space-6); }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:var(--space-5) 0; }
+  nav ul { display:flex; gap:var(--space-6); list-style:none; padding:0; margin:0; }
+  nav a { text-decoration:none; color:var(--color-fg); }
+  .hero { padding:var(--space-24) 0 var(--space-16); }
+  .hero h1 { font-size:var(--text-display); line-height:1.02; max-width:12ch; }
+  .hero p { font-size:var(--text-lg); color:var(--color-muted); max-width:42rem; }
+  .cta-row { display:flex; gap:var(--space-4); margin-top:var(--space-6); }
+  .btn { display:inline-block; text-decoration:none; padding:var(--space-3) var(--space-6); border-radius:var(--radius-full); font-weight:600; }
+  .btn-primary { background:var(--color-primary); color:var(--color-primary-fg); }
+  .btn-secondary { border:1px solid var(--color-border); color:var(--color-fg); }
+  .logos { padding:var(--space-8) 0; border-top:1px solid var(--color-border); border-bottom:1px solid var(--color-border); color:var(--color-muted); }
+  .logos-grid { display:grid; grid-template-columns:repeat(5, 1fr); gap:var(--space-4); text-align:center; }
+  .features { padding:var(--space-24) 0; }
+  .feature-row { display:grid; grid-template-columns:1fr 1fr; gap:var(--space-10); align-items:center; margin-bottom:var(--space-16); }
+  .feature-row:nth-child(even) .feature-media { order:-1; }
+  .feature-media { min-height:280px; border-radius:var(--radius-lg); background:linear-gradient(135deg, #123B87, #29B7D3); opacity:0.12; border:1px solid var(--color-border); }
+  .eyebrow { text-transform:uppercase; letter-spacing:var(--tracking-caps); color:var(--color-accent-1); font-size:var(--text-sm); font-weight:700; }
+  .proof { background:var(--color-surface); padding:var(--space-16); border-radius:var(--radius-lg); box-shadow:var(--shadow-md); }
+  .quote { font-family:var(--font-display); font-size:var(--text-2xl); line-height:1.2; }
+  .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:var(--space-8); padding:var(--space-16) 0; border-top:1px solid var(--color-border); }
+  @media (max-width: 860px) { .feature-row, .footer-grid, .logos-grid { grid-template-columns:1fr; } .hero h1 { font-size:var(--text-4xl); } }
+</style>
+<main>
+  <div class="container">
+    <nav>
+      <img src="../../02-identity/logo/horizontal.svg" alt="TGF" style="height:32px" />
+      <ul><li><a href="#features">Features</a></li><li><a href="#proof">Proof</a></li><li><a href="#contact">Contact</a></li></ul>
+      <a class="btn btn-primary" href="#contact">Start now</a>
+    </nav>
+    <section class="hero">
+      <h1>Catalyzing strategy with structure.</h1>
+      <p>TGF gives leadership teams a sharper way to govern transformation: one framework, one language, and one operating logic that can survive contact with the real organization.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#contact">Request a strategy session</a>
+        <a class="btn btn-secondary" href="#features">Explore the system</a>
+      </div>
+    </section>
+  </div>
+  <section class="logos">
+    <div class="container logos-grid"><span>Board-ready</span><span>Advisory-safe</span><span>Signal-first</span><span>Token-driven</span><span>Claude-ready</span></div>
+  </section>
+  <section class="features" id="features"><div class="container">
+        <div class="feature-row">
+          <div>
+            <div class="eyebrow">Framework clarity</div>
+            <h2>A governing model that scales</h2>
+            <p>Turn strategy into a repeatable operating language across teams and time horizons.</p>
+          </div>
+          <div class="feature-media"></div>
+        </div>
+        
+        <div class="feature-row">
+          <div>
+            <div class="eyebrow">Executive alignment</div>
+            <h2>One view of the whole system</h2>
+            <p>Create a common picture for boards, leaders, and operators without flattening nuance.</p>
+          </div>
+          <div class="feature-media"></div>
+        </div>
+        
+        <div class="feature-row">
+          <div>
+            <div class="eyebrow">Decision momentum</div>
+            <h2>Catalyze action with structure</h2>
+            <p>Sequence priorities and choices so transformation keeps coherence as it moves.</p>
+          </div>
+          <div class="feature-media"></div>
+        </div>
+        </div></section>
+  <section id="proof"><div class="container"><div class="proof"><div class="quote">“TGF helped us replace slide-deck strategy with an operating frame the whole leadership team could actually use.”</div><p style="color:var(--color-muted)">Managing Partner · Transformation Advisory Firm</p></div></div></section>
+  <section id="contact"><div class="container" style="padding:var(--space-24) 0;text-align:center"><h2 style="font-size:var(--text-4xl)">Build a strategic system leaders can hold onto.</h2><p style="color:var(--color-muted);max-width:42rem;margin:0 auto">Give complex change a clearer frame, a stronger signal, and a more credible story.</p><p style="margin-top:var(--space-8)"><a class="btn btn-primary" href="#">Request a strategy session</a></p></div></section>
+  <footer><div class="container footer-grid"><div><img src="../../02-identity/logo/horizontal.svg" alt="TGF" style="height:28px" /><p style="color:var(--color-muted)">Catalyzing Strategy</p></div><div><strong>Platform</strong><p>Landing</p><p>Deck</p><p>Social</p></div><div><strong>Brand</strong><p>Guidelines</p><p>Tokens</p><p>Icons</p></div><div><strong>Contact</strong><p>hello@example.com</p><p>+1 000 000 0000</p></div></div></footer>
+</main>
+
+</body>
+</html>

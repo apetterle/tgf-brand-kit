@@ -1,0 +1,185 @@
+{
+  "templateName": "TGF Gamma Template: social 1x1",
+  "generatedAt": "2026-04-24T13:13:47+00:00",
+  "gammaFormat": "social",
+  "dimensions": "1x1",
+  "recommendedLength": "5 to 8 social cards",
+  "exportRecommendation": "Gamma URL, then PNG export from Gamma if needed",
+  "brand": {
+    "name": "TGF",
+    "tagline": "Catalyzing Strategy",
+    "metaphor": "framework",
+    "positioning": "TGF is the strategic framework brand that turns transformation into a disciplined system leaders can align around.",
+    "audience": "Board-level advisors, transformation leaders, and executive teams steering organization-wide change.",
+    "tone": [
+      "precise",
+      "high-agency",
+      "measured"
+    ],
+    "personality": [
+      "Architectural",
+      "Exacting",
+      "Calm",
+      "Institutional"
+    ]
+  },
+  "assets": {
+    "logo": "../../02-identity/logo/horizontal.svg",
+    "mark": "../../02-identity/logo/mark.svg",
+    "brandBook": "../../05-guidelines/brand-book.html",
+    "coverTemplates": {
+      "folder": "../assets/covers/social-square/",
+      "format": "1:1 social",
+      "languages": [
+        "pt",
+        "en"
+      ],
+      "recommendedDefault": {
+        "pt": "../assets/covers/social-square/gamma-cover-pt-horizontal.png",
+        "en": "../assets/covers/social-square/gamma-cover-en-horizontal.png"
+      },
+      "logoVariants": {
+        "primary": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-primary.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-primary.png"
+        },
+        "horizontal": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-horizontal.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-horizontal.png"
+        },
+        "stacked": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-stacked.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-stacked.png"
+        },
+        "mark": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-mark.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-mark.png"
+        },
+        "favicon": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-favicon.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-favicon.png"
+        },
+        "social-avatar": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-social-avatar.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-social-avatar.png"
+        },
+        "inverse": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-inverse.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-inverse.png"
+        },
+        "mono-black": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-mono-black.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-mono-black.png"
+        },
+        "mono-white": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-mono-white.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-mono-white.png"
+        }
+      },
+      "usage": "Use as opening, closing, or section-transition cover artwork. Preserve the selected logos exactly; do not redraw or substitute them."
+    }
+  },
+  "theme": {
+    "colors": {
+      "primary": "#123B87",
+      "secondary": "#29B7D3",
+      "accent1": "#56C9E8",
+      "accent2": "#0F2752",
+      "background": "#F7FAFF",
+      "text": "#112338"
+    },
+    "typography": {
+      "display": "Sora",
+      "body": "IBM Plex Sans",
+      "mono": "IBM Plex Mono"
+    },
+    "shapeLanguage": [
+      "Angular frames",
+      "Nested planes",
+      "Negative-space thresholds"
+    ],
+    "imagery": {
+      "style": "Abstract architectural compositions and executive documentary photography with cool grading.",
+      "treatments": [
+        "Angular cropping",
+        "Thin line overlays",
+        "Cool blue tonal wash"
+      ],
+      "avoid": [
+        "Generic stock handshakes",
+        "Overly busy abstract 3D scenes",
+        "Rounded playful illustrations"
+      ]
+    },
+    "motion": [
+      "Objects align to grid before they move.",
+      "Motion should feel sequenced, not elastic.",
+      "Use directional reveals to reinforce architecture."
+    ]
+  },
+  "contentTemplates": [
+    {
+      "name": "Hook",
+      "goal": "one sharp idea with strong brand motif"
+    },
+    {
+      "name": "Tension",
+      "goal": "the audience problem in plain language"
+    },
+    {
+      "name": "Insight",
+      "goal": "one useful reframing"
+    },
+    {
+      "name": "Framework",
+      "goal": "simple model or three-part idea"
+    },
+    {
+      "name": "Proof",
+      "goal": "quote, stat, or example"
+    },
+    {
+      "name": "CTA",
+      "goal": "clear save/share/comment/action prompt"
+    }
+  ],
+  "defaultStoryline": {
+    "opening": "Catalyzing strategy with structure.",
+    "tension": "Fragmented strategic language across teams.",
+    "method": "Build a strategic system leaders can hold onto.",
+    "pillars": [
+      {
+        "title": "Framework clarity",
+        "headline": "A governing model that scales",
+        "body": "Turn strategy into a repeatable operating language across teams and time horizons."
+      },
+      {
+        "title": "Executive alignment",
+        "headline": "One view of the whole system",
+        "body": "Create a common picture for boards, leaders, and operators without flattening nuance."
+      },
+      {
+        "title": "Decision momentum",
+        "headline": "Catalyze action with structure",
+        "body": "Sequence priorities and choices so transformation keeps coherence as it moves."
+      }
+    ],
+    "proof": {
+      "quote": "TGF helped us replace slide-deck strategy with an operating frame the whole leadership team could actually use.",
+      "speaker": "Managing Partner",
+      "organization": "Transformation Advisory Firm"
+    },
+    "cta": {
+      "headline": "Build a strategic system leaders can hold onto.",
+      "subhead": "Give complex change a clearer frame, a stronger signal, and a more credible story.",
+      "button": "Request a strategy session"
+    }
+  },
+  "qualityRules": [
+    "Use one idea per slide.",
+    "Avoid dense bullet slides.",
+    "Do not place the logo on every slide.",
+    "Use brand colors only from this template.",
+    "Avoid generic AI, cybersecurity, or consultancy stock visuals."
+  ]
+}

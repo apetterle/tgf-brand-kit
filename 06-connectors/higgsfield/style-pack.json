@@ -1,0 +1,46 @@
+{
+  "spec": "higgsfield-style-pack/1.0",
+  "brand": "TGF",
+  "palette": [
+    "#123B87",
+    "#29B7D3",
+    "#56C9E8",
+    "#0F2752",
+    "#F7FAFF",
+    "#E7EEF8",
+    "#CFD9E8",
+    "#9FB0C5",
+    "#6E829A",
+    "#42556E",
+    "#23354B",
+    "#112338"
+  ],
+  "primary": "#123B87",
+  "mood": [
+    "Architectural",
+    "Exacting",
+    "Calm",
+    "Institutional"
+  ],
+  "imageryStyle": "Abstract architectural compositions and executive documentary photography with cool grading.",
+  "treatments": [
+    "Angular cropping",
+    "Thin line overlays",
+    "Cool blue tonal wash"
+  ],
+  "avoid": [
+    "Generic stock handshakes",
+    "Overly busy abstract 3D scenes",
+    "Rounded playful illustrations"
+  ],
+  "motionPrinciples": [
+    "Objects align to grid before they move.",
+    "Motion should feel sequenced, not elastic.",
+    "Use directional reveals to reinforce architecture."
+  ],
+  "aspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ]
+}

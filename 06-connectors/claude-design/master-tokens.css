@@ -1,0 +1,169 @@
+/* ========================================================================
+   Claude Design — Master Tokens
+   Parent layer shared across all four brands: Re-Org.AI, BoardAcumen,
+   AI Trust, TGF. Each brand's 03-system/tokens.css imports this file
+   and overrides only the identity layer (color, typography, iconography).
+
+   Version:       1.0.0
+   Last updated:  2026-04-22
+   Base unit:     4px
+   ======================================================================== */
+
+:root {
+  /* ---------------------------------------------------------------------
+     SPACING — 4px base unit, 13-step scale
+     Usage: --space-{n} where n corresponds to multiples of the base unit.
+     Example: --space-4 = 16px (4 × base). Pattern spacing uses 4, 6, 8, 12.
+  --------------------------------------------------------------------- */
+  --space-base: 4px;
+  --space-0: 0;
+  --space-1: 4px;     /* 1 × base — hairline */
+  --space-2: 8px;     /* 2 × base — tight grouping */
+  --space-3: 12px;    /* 3 × base */
+  --space-4: 16px;    /* 4 × base — default gutter */
+  --space-5: 20px;    /* 5 × base */
+  --space-6: 24px;    /* 6 × base — card padding */
+  --space-8: 32px;    /* 8 × base — section gutter */
+  --space-10: 40px;   /* 10 × base */
+  --space-12: 48px;   /* 12 × base — button height / nav height */
+  --space-16: 64px;   /* 16 × base — section spacing (compact) */
+  --space-24: 96px;   /* 24 × base — section spacing (default) */
+  --space-32: 128px;  /* 32 × base — hero breathing room */
+
+  /* ---------------------------------------------------------------------
+     RADIUS — shared across brands, individual brands may extend.
+     Ruler (TGF) and Sage (BoardAcumen, AI Trust) default to md / lg.
+     Creator (Re-Org.AI) may extend with "sharp" (--radius-none).
+  --------------------------------------------------------------------- */
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;  /* pill — used for AI Trust buttons */
+
+  /* ---------------------------------------------------------------------
+     BREAKPOINTS — mobile-first, six steps.
+     Also exposed as CSS container-query sizes where supported.
+  --------------------------------------------------------------------- */
+  --bp-xs: 360px;     /* small phone */
+  --bp-sm: 640px;     /* large phone / small tablet portrait */
+  --bp-md: 768px;     /* tablet */
+  --bp-lg: 1024px;    /* small laptop */
+  --bp-xl: 1280px;    /* desktop */
+  --bp-2xl: 1536px;   /* large desktop / presentation */
+
+  /* ---------------------------------------------------------------------
+     MOTION — single shared easing curve (confident, non-bouncy).
+     Durations stepped to match perception thresholds.
+  --------------------------------------------------------------------- */
+  --motion-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --motion-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --motion-ease-out: cubic-bezier(0, 0, 0.2, 1);
+
+  --motion-duration-fast: 150ms;    /* hover, focus, micro-feedback */
+  --motion-duration-base: 250ms;    /* default interaction, reveal */
+  --motion-duration-slow: 450ms;    /* cross-section transition, modal open */
+  --motion-duration-deliberate: 700ms; /* hero animation, brand moments */
+
+  /* ---------------------------------------------------------------------
+     TYPE RHYTHM — parent-level line-height families.
+     Brands override font family and scale ratio; they inherit rhythm.
+  --------------------------------------------------------------------- */
+  --line-height-tight: 1.08;    /* display headlines */
+  --line-height-snug: 1.25;     /* section headers */
+  --line-height-normal: 1.55;   /* body copy */
+  --line-height-relaxed: 1.72;  /* editorial long-form (BoardAcumen) */
+
+  --letter-spacing-tighter: -0.03em;
+  --letter-spacing-tight: -0.015em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.04em;
+  --letter-spacing-wider: 0.08em;
+  --letter-spacing-widest: 0.14em;  /* small-caps / eyebrow labels */
+
+  /* ---------------------------------------------------------------------
+     COMPONENT CONTRACTS — shared invariants every brand inherits.
+     Specific visual tokens (color, exact radius) come from the brand.
+  --------------------------------------------------------------------- */
+  --button-height-sm: 36px;
+  --button-height-md: 48px;     /* default */
+  --button-height-lg: 56px;
+  --button-padding-x: var(--space-6);
+
+  --input-height: 48px;
+  --input-padding-x: var(--space-4);
+
+  --nav-height: 72px;
+  --nav-logo-height: 32px;
+
+  --card-padding: var(--space-6);
+  --card-padding-lg: var(--space-8);
+
+  --modal-max-width: 640px;
+  --modal-padding: var(--space-8);
+
+  /* ---------------------------------------------------------------------
+     ELEVATION — four steps, used consistently across all brands.
+     Brands do not override elevation; it is part of the shared language.
+  --------------------------------------------------------------------- */
+  --elevation-0: none;
+  --elevation-1: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 1px rgba(15, 23, 42, 0.04);
+  --elevation-2: 0 4px 8px rgba(15, 23, 42, 0.08), 0 2px 4px rgba(15, 23, 42, 0.04);
+  --elevation-3: 0 12px 24px rgba(15, 23, 42, 0.10), 0 4px 8px rgba(15, 23, 42, 0.06);
+  --elevation-4: 0 24px 48px rgba(15, 23, 42, 0.14), 0 8px 16px rgba(15, 23, 42, 0.08);
+
+  /* ---------------------------------------------------------------------
+     Z-INDEX LADDER — single ladder prevents collisions across brands.
+  --------------------------------------------------------------------- */
+  --z-base: 0;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky-nav: 500;
+  --z-overlay: 1000;
+  --z-modal: 1100;
+  --z-toast: 1200;
+  --z-tooltip: 1300;
+
+  /* ---------------------------------------------------------------------
+     FOCUS — accessibility-critical. Outline offset and width are shared.
+     Color of the outline comes from the brand's primary token.
+  --------------------------------------------------------------------- */
+  --focus-outline-width: 2px;
+  --focus-outline-offset: 2px;
+  --focus-outline-style: solid;
+
+  /* ---------------------------------------------------------------------
+     ANIMATION REDUCTION — honored by all brands.
+  --------------------------------------------------------------------- */
+  @media (prefers-reduced-motion: reduce) {
+    --motion-duration-fast: 0ms;
+    --motion-duration-base: 0ms;
+    --motion-duration-slow: 0ms;
+    --motion-duration-deliberate: 0ms;
+  }
+}
+
+/* ========================================================================
+   USAGE NOTES
+
+   In each brand's 03-system/tokens.css, start with:
+
+     @import url("../../claude-design/tokens/master-tokens.css");
+
+     :root {
+       /* brand-specific color, typography, icon tokens below */
+     }
+
+   Overrides at the brand level are expected for:
+     - --color-primary and full color palette
+     - --font-display, --font-body, --font-mono
+     - --type-scale-ratio (1.2 / 1.25 / 1.333)
+     - --icon-style (line / solid / duotone / geometric)
+
+   Overrides at the brand level are DISCOURAGED for:
+     - --space-* (breaks the shared grammar)
+     - --motion-ease (breaks the shared feel)
+     - --z-* (causes layering conflicts across surfaces)
+     - --focus-outline-* (accessibility-critical)
+   ======================================================================== */

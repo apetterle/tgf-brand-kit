@@ -1,0 +1,512 @@
+{
+  "$schema": "https://schemas.projectfactory.brand/brand-kit/v1.json",
+  "spec": "universal-brand-kit/1.0",
+  "generatedAt": "2026-05-28T20:37:52Z",
+  "brand": {
+    "name": "TGF",
+    "slug": "tgf",
+    "owner": "Project Factory",
+    "version": "0.1.0",
+    "tagline": "Catalyzing strategy with structure.",
+    "category": "strategic transformation framework",
+    "positioning": "TGF is the strategic framework brand that turns transformation into a disciplined system leaders can align around.",
+    "audience": "Board-level advisors, transformation leaders, and executive teams steering organization-wide change.",
+    "archetype": "Ruler",
+    "channels": [
+      "web",
+      "instagram",
+      "linkedin",
+      "x",
+      "youtube",
+      "email",
+      "print",
+      "presentation",
+      "video"
+    ]
+  },
+  "colors": {
+    "primary": {
+      "name": "Primary",
+      "hex": "#123B87",
+      "rgb": [
+        18,
+        59,
+        135
+      ],
+      "usage": "Primary CTA, core surfaces, key highlights",
+      "onLight": true,
+      "onDark": true
+    },
+    "secondary": {
+      "name": "Secondary",
+      "hex": "#29B7D3",
+      "rgb": [
+        41,
+        183,
+        211
+      ],
+      "usage": "Secondary highlights, diagrams, data accents",
+      "onLight": true,
+      "onDark": true
+    },
+    "accents": [
+      {
+        "name": "Accent 1",
+        "hex": "#56C9E8",
+        "rgb": [
+          86,
+          201,
+          232
+        ],
+        "usage": "Highlights and emphasis",
+        "onLight": true,
+        "onDark": true
+      },
+      {
+        "name": "Accent 2",
+        "hex": "#0F2752",
+        "rgb": [
+          15,
+          39,
+          82
+        ],
+        "usage": "Highlights and emphasis",
+        "onLight": true,
+        "onDark": false
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Neutral 0",
+        "hex": "#F7FAFF",
+        "rgb": [
+          247,
+          250,
+          255
+        ],
+        "usage": "Surfaces and text hierarchy",
+        "onLight": true,
+        "onDark": false
+      },
+      {
+        "name": "Neutral 1",
+        "hex": "#E7EEF8",
+        "rgb": [
+          231,
+          238,
+          248
+        ],
+        "usage": "Surfaces and text hierarchy",
+        "onLight": true,
+        "onDark": false
+      },
+      {
+        "name": "Neutral 2",
+        "hex": "#CFD9E8",
+        "rgb": [
+          207,
+          217,
+          232
+        ],
+        "usage": "Surfaces and text hierarchy",
+        "onLight": true,
+        "onDark": false
+      },
+      {
+        "name": "Neutral 3",
+        "hex": "#9FB0C5",
+        "rgb": [
+          159,
+          176,
+          197
+        ],
+        "usage": "Surfaces and text hierarchy",
+        "onLight": true,
+        "onDark": false
+      },
+      {
+        "name": "Neutral 4",
+        "hex": "#6E829A",
+        "rgb": [
+          110,
+          130,
+          154
+        ],
+        "usage": "Surfaces and text hierarchy",
+        "onLight": true,
+        "onDark": true
+      },
+      {
+        "name": "Neutral 5",
+        "hex": "#42556E",
+        "rgb": [
+          66,
+          85,
+          110
+        ],
+        "usage": "Surfaces and text hierarchy",
+        "onLight": false,
+        "onDark": true
+      },
+      {
+        "name": "Neutral 6",
+        "hex": "#23354B",
+        "rgb": [
+          35,
+          53,
+          75
+        ],
+        "usage": "Surfaces and text hierarchy",
+        "onLight": false,
+        "onDark": true
+      },
+      {
+        "name": "Neutral 7",
+        "hex": "#112338",
+        "rgb": [
+          17,
+          35,
+          56
+        ],
+        "usage": "Surfaces and text hierarchy",
+        "onLight": false,
+        "onDark": true
+      }
+    ],
+    "semantic": {
+      "success": {
+        "name": "Success",
+        "hex": "#267C78",
+        "rgb": [
+          38,
+          124,
+          120
+        ],
+        "usage": "Positive states",
+        "onLight": true,
+        "onDark": true
+      },
+      "warning": {
+        "name": "Warning",
+        "hex": "#D89A2E",
+        "rgb": [
+          216,
+          154,
+          46
+        ],
+        "usage": "Warnings and cautions",
+        "onLight": true,
+        "onDark": false
+      },
+      "error": {
+        "name": "Error",
+        "hex": "#C64E4E",
+        "rgb": [
+          198,
+          78,
+          78
+        ],
+        "usage": "Errors and destructive states",
+        "onLight": true,
+        "onDark": false
+      },
+      "info": {
+        "name": "Info",
+        "hex": "#1E61AE",
+        "rgb": [
+          30,
+          97,
+          174
+        ],
+        "usage": "Informational surfaces",
+        "onLight": true,
+        "onDark": true
+      }
+    },
+    "darkMode": {
+      "bg": "#0B1C35",
+      "surface": "#132B52",
+      "fg": "#F4F8FD",
+      "muted": "#B3C1D1"
+    }
+  },
+  "typography": {
+    "display": {
+      "family": "Sora",
+      "source": "Google Fonts",
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "googleFontsSpecimen": "https://fonts.google.com/specimen/Sora",
+      "cssImportUrl": "https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap",
+      "cssStack": "\"Sora\", system-ui, sans-serif"
+    },
+    "body": {
+      "family": "IBM Plex Sans",
+      "source": "Google Fonts",
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "googleFontsSpecimen": "https://fonts.google.com/specimen/IBM+Plex+Sans",
+      "cssImportUrl": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap",
+      "cssStack": "\"IBM Plex Sans\", system-ui, sans-serif"
+    },
+    "mono": {
+      "family": "IBM Plex Mono",
+      "source": "Google Fonts",
+      "weights": [
+        400,
+        500
+      ],
+      "googleFontsSpecimen": "https://fonts.google.com/specimen/IBM+Plex+Mono",
+      "cssImportUrl": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap",
+      "cssStack": "\"IBM Plex Mono\", system-ui, sans-serif"
+    },
+    "combinedGoogleFontsUrl": "https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap",
+    "scale": {
+      "ratio": 1.25,
+      "baseRem": 1,
+      "steps": {
+        "xs": 0.64,
+        "sm": 0.8,
+        "base": 1.0,
+        "md": 1.25,
+        "lg": 1.562,
+        "xl": 1.953,
+        "2xl": 2.441,
+        "3xl": 3.052,
+        "4xl": 3.815,
+        "5xl": 4.768,
+        "6xl": 5.96,
+        "display": 7.451
+      }
+    },
+    "lineHeights": {
+      "tight": 1.08,
+      "normal": 1.55,
+      "relaxed": 1.72
+    },
+    "letterSpacing": {
+      "tight": "-0.02em",
+      "normal": "0",
+      "wide": "0.06em"
+    }
+  },
+  "logos": {
+    "files": {
+      "primary": {
+        "svg": "02-identity/logo/primary.svg",
+        "png": "02-identity/logo/primary.png",
+        "highRes": "02-identity/logo/high-res/primary@8x.png"
+      },
+      "horizontal": {
+        "svg": "02-identity/logo/horizontal.svg",
+        "png": "02-identity/logo/horizontal.png",
+        "highRes": "02-identity/logo/high-res/horizontal@8x.png"
+      },
+      "stacked": {
+        "svg": "02-identity/logo/stacked.svg",
+        "png": "02-identity/logo/stacked.png",
+        "highRes": "02-identity/logo/high-res/stacked@8x.png"
+      },
+      "mark": {
+        "svg": "02-identity/logo/mark.svg",
+        "png": "02-identity/logo/mark.png",
+        "highRes": "02-identity/logo/high-res/mark@8x.png"
+      },
+      "mono-black": {
+        "svg": "02-identity/logo/mono-black.svg",
+        "png": "02-identity/logo/mono-black.png",
+        "highRes": "02-identity/logo/high-res/mono-black@8x.png"
+      },
+      "mono-white": {
+        "svg": "02-identity/logo/mono-white.svg",
+        "png": "02-identity/logo/mono-white.png",
+        "highRes": "02-identity/logo/high-res/mono-white@8x.png"
+      },
+      "inverse": {
+        "svg": "02-identity/logo/inverse.svg",
+        "png": "02-identity/logo/inverse.png",
+        "highRes": "02-identity/logo/high-res/inverse@8x.png"
+      },
+      "favicon": {
+        "svg": "02-identity/logo/favicon.svg",
+        "png": "02-identity/logo/favicon.png",
+        "highRes": "02-identity/logo/high-res/favicon@8x.png"
+      },
+      "social-avatar": {
+        "svg": "02-identity/logo/social-avatar.svg",
+        "png": "02-identity/logo/social-avatar.png",
+        "highRes": "02-identity/logo/high-res/social-avatar@8x.png"
+      }
+    },
+    "canonicalSource": "_canonical-logos/tgf/",
+    "usage": {
+      "default": "horizontal",
+      "fullLockup": "primary",
+      "avatar": "mark",
+      "favicon": "favicon",
+      "onDarkBackground": "mono-white",
+      "onLightBackground": "mono-black",
+      "photographicBackground": "inverse",
+      "social": "social-avatar"
+    },
+    "clearspace": "Use half the mark width as minimum clearspace on all sides.",
+    "minSizePx": 24
+  },
+  "iconography": {
+    "style": "geometric",
+    "strokeWidth": 1.75,
+    "gridSize": 24,
+    "cornerRadius": 2
+  },
+  "imagery": {
+    "style": "Abstract architectural compositions and executive documentary photography with cool grading.",
+    "treatments": [
+      "Angular cropping",
+      "Thin line overlays",
+      "Cool blue tonal wash"
+    ],
+    "doNots": [
+      "Generic stock handshakes",
+      "Overly busy abstract 3D scenes",
+      "Rounded playful illustrations"
+    ]
+  },
+  "motion": {
+    "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+    "durations": {
+      "fast": "150ms",
+      "normal": "250ms",
+      "slow": "450ms"
+    },
+    "principles": [
+      "Objects align to grid before they move.",
+      "Motion should feel sequenced, not elastic.",
+      "Use directional reveals to reinforce architecture."
+    ]
+  },
+  "system": {
+    "spacing": {
+      "baseUnit": 4,
+      "scale": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        16,
+        24,
+        32
+      ]
+    },
+    "radius": {
+      "none": "0",
+      "sm": "4px",
+      "md": "8px",
+      "lg": "18px",
+      "full": "9999px"
+    },
+    "elevation": {
+      "none": "none",
+      "sm": "0 1px 2px rgba(17,35,56,0.06)",
+      "md": "0 8px 24px rgba(17,35,56,0.08)",
+      "lg": "0 16px 40px rgba(17,35,56,0.14)",
+      "xl": "0 24px 60px rgba(17,35,56,0.18)"
+    },
+    "breakpoints": {
+      "xs": "360px",
+      "sm": "640px",
+      "md": "768px",
+      "lg": "1024px",
+      "xl": "1280px",
+      "2xl": "1536px"
+    },
+    "components": {
+      "button": {
+        "radius": "10px",
+        "height": "48px"
+      },
+      "card": {
+        "radius": "18px"
+      },
+      "nav": {
+        "logoHeight": "32px"
+      }
+    }
+  },
+  "voice": {
+    "tone": [
+      "precise",
+      "high-agency",
+      "measured"
+    ],
+    "traits": [
+      "Precise",
+      "Strategic",
+      "Measured"
+    ],
+    "do": [
+      "Lead with the governing idea, then prove it.",
+      "Use short declarative statements.",
+      "Make strategic language concrete."
+    ],
+    "dont": [
+      "Use hype words like disrupt or revolutionize.",
+      "Over-explain with consultant filler.",
+      "Sound breezy or casual in executive contexts."
+    ],
+    "useWords": [
+      "framework",
+      "catalyze",
+      "govern",
+      "align",
+      "sequence",
+      "signal"
+    ],
+    "avoidWords": [
+      "synergy",
+      "game-changing",
+      "best-in-class",
+      "disruptive"
+    ],
+    "samples": {
+      "headline": "Catalyzing strategy with structure.",
+      "microcopy": "See the framework",
+      "longForm": "TGF gives leadership teams a sharper way to govern transformation: one framework, one language, and one operating logic that can survive contact with the real organization."
+    }
+  },
+  "governance": {
+    "misuses": [
+      "Do not distort or redraw the mark outside documented variations.",
+      "Do not introduce new colors outside the approved palette.",
+      "Do not replace the display or body typefaces with near-matches.",
+      "Do not use the optional tagline as a mandatory lockup in every application."
+    ],
+    "approvalChain": [
+      "Tier 1: routine social, email, and internal docs may use approved templates without review.",
+      "Tier 2: external decks, landing pages, and campaigns require design review.",
+      "Tier 3: logo changes, new sub-brands, or architecture changes require brand-owner approval."
+    ],
+    "license": "Concept system for internal brand development and Claude Design handoff."
+  },
+  "entryPoints": {
+    "sourceOfTruth": "brand.json",
+    "tokensCss": "03-system/tokens.css",
+    "tokensTs": "03-system/tokens.ts",
+    "tailwind": "03-system/tailwind.config.cjs",
+    "brandBook": "05-guidelines/brand-book.html",
+    "connectors": "06-connectors/"
+  }
+}
